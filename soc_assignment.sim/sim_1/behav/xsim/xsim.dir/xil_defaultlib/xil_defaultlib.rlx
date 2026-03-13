@@ -1,0 +1,9 @@
+0.7
+2020.2
+May 22 2025
+00:13:55
+D:/zip bomb/soc_assignment/soc_assignment.sim/sim_1/behav/xsim/glbl.v,1741209010,verilog,,,,glbl,,,,,,,,
+D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/imports/vs-assign/DatapathPipelined.v,1765482436,verilog,,D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/imports/vs-assign/DividerUnsignedPipelined.v,,DatapathPipelined;MemorySingleCycle;Processor;RegFile,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/imports/vs-assign/DividerUnsignedPipelined.v,1764258577,verilog,,D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/imports/vs-assign/cla.v,,DividerUnsignedPipelined;divu_1iter,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/imports/vs-assign/cla.v,1763885652,verilog,,D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/new/tb_Processor.v,,cla;gp1;gp4;gp8,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,
+D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/new/tb_Processor.v,1765481458,verilog,,,,tb_lui,,,../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef,,,,,

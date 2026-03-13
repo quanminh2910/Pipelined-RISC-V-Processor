@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+tb_lui FAILED: cycles_current = 5, expected 6
+Fatal: 
+Time: 95 ns  Iteration: 0  Process: /tb_lui/Initial39_20  Scope: tb_lui  File: D:/zip bomb/soc_assignment/soc_assignment.srcs/sources_1/new/tb_Processor.v Line: 56
+$finish called at time : 95 ns
+The simulator has terminated in an unexpected manner with exit code 1073807364.  Please review the simulation log (xsim.log) for details.

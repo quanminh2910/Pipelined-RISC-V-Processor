@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  --include "../../../../../../VIVADO/2025.1/Vivado/data/rsb/busdef" \
+"../../../../soc_assignment.srcs/sources_1/imports/vs-assign/DatapathPipelined.v" \
+"../../../../soc_assignment.srcs/sources_1/imports/vs-assign/DividerUnsignedPipelined.v" \
+"../../../../soc_assignment.srcs/sources_1/imports/vs-assign/cla.v" \
+"../../../../soc_assignment.srcs/sources_1/new/tb_Processor.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
